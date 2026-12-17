@@ -19,6 +19,7 @@ const VALIDATORS = {
   password: (value) => validatePassword(value),
 };
 
+// functions
 export default function Login() {
   const [initialEmail] = useState(readRememberedEmail);
   const [values, setValues] = useState(() => ({

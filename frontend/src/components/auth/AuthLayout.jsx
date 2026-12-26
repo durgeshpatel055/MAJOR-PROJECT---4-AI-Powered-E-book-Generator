@@ -20,6 +20,7 @@ export default function AuthLayout({ children, alternate }) {
           <div className="absolute bottom-[14%] left-[-4.5rem] hidden h-40 w-40 rounded-full border border-clay-500/[0.12] xl:block" />
         </div>
 
+        
         {/* Compact brand header on mobile and tablet */}
         <header className="relative z-10 flex items-center justify-between gap-4 px-5 pt-6 sm:px-8 sm:pt-7 lg:hidden">
           <Logo />

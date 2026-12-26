@@ -11,6 +11,7 @@ export default function PasswordStrength({ password }) {
   const { score, label } = getPasswordStrength(password);
 
   if (!score) return null;
+  
 
   const tone = TONES[score];
 

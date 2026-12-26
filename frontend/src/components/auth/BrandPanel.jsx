@@ -33,6 +33,7 @@ function CoverMotif() {
   );
 }
 
+
 function BookShowcase() {
   return (
     <div
